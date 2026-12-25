@@ -22,22 +22,19 @@ Full-Stack SWE @Kigo | Applications & Cloud Infrastructure | 7x Hackathon Winner
 
 <br>
 
-## 👋 About Me
+## About me
 
-I am a Full-Stack Software Engineer specializing in distributed systems, scalable architectures, and reliable end-to-end product delivery. Currently at Kigo — [@erika-amastal](https://github.com/erika-amastal) — I drive comprehensive integrations and feature development across the entire application ecosystem.
+I'm a full-stack software engineer at Kigo ([@erika-amastal](https://github.com/erika-amastal)). I own my work end to end: I provision cloud infrastructure, design backends with Domain-Driven Design (DDD), and build features and integrations across the app's frontend and backend.
 
-My engineering approach bridges complex technical challenges with business needs, focusing on high performance, maintainability, and clear execution across the stack.
+I specialize in distributed systems: event-driven, high-availability services that stay fast and consistent under heavy load. I build them with Go, TypeScript, and Python on AWS and Kubernetes.
 
-- **🔧 End-to-End Engineering:** I take full ownership of the product lifecycle. My work ranges from provisioning new cloud infrastructure and architecting robust backends using Domain-Driven Design (DDD), to integrating complex new features across both frontend and backend for the Kigo app.
-- **🏗️ Scalable Architecture:** Focused on building event-driven, high-availability systems using Go, TypeScript, Python, and AWS/Kubernetes that remain fast and consistent under heavy loads.
-- **👥 Technical Leadership:** Experienced in mentoring engineers and establishing best practices. I have led technical teams at Cruz Roja Puebla (Django microservices) and SYNTAX (Cloud operations center for 2,000+ servers), driving collaborative and high-quality delivery.
-- **🎯 Product-Minded Ownership:** I align technical decisions with real-world user needs and business objectives to ship features that drive measurable impact.
+I've led technical teams at Cruz Roja Puebla, where we worked on Django microservices, and at SYNTAX, on a cloud operations center for 2,000+ servers. I've also mentored engineers and established best practices. I base technical decisions on what users need and what the business is trying to achieve.
 
-📍 Based in Puebla, México — building software that scales.
+📍 Puebla, México
 
 <br>
 
-## 🏆 Achievements
+## Achievements
 
 - **2nd Place** – HackMTY 2026 - Capital One Challenge
 - **2nd Place** – Quantum Computing for Water Challenges 2026 (International, LATAM)
@@ -49,7 +46,7 @@ My engineering approach bridges complex technical challenges with business needs
 
 <br>
 
-## 🎓 Education & Certifications
+## Education & certifications
 
 **Benemérita Universidad Autónoma de Puebla**  
 Computer Science Engineering | 9th Semester | 2023 - 2027
@@ -61,14 +58,14 @@ Computer Science Engineering | 9th Semester | 2023 - 2027
 
 <br>
 
-# 🌐 Socials
+# Socials
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/erikaax) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/erika.amastal) [![Codeforces](https://img.shields.io/badge/Codeforces-445f9d?style=for-the-badge&logo=Codeforces&logoColor=white)](https://codeforces.com/profile/ErikaAX) [![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06)](https://leetcode.com/u/ErikaAX08/)
 
 <br>
 <br>
 
-# 💻 Tech Stack:
+# Tech stack
 
 <b>Machine Learning & Data Science</b></br></br>
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
@@ -101,14 +98,8 @@ Computer Science Engineering | 9th Semester | 2023 - 2027
 ![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 
 
-# 📊 GitHub Stats:
+# GitHub stats
 
 ![](https://github-readme-stats.vercel.app/api?username=ErikaAX08&theme=omni&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://github-readme-streak-stats.herokuapp.com/?user=ErikaAX08&theme=omni&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=ErikaAX08&theme=omni&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
----
-
-<div align="center">
-  <i>Building scalable systems and intelligent infrastructure.</i>
-</div>
